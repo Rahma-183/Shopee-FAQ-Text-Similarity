@@ -1,0 +1,26 @@
+# Dependensi Python untuk Proyek Analisis Kemiripan Teks FAQ Shopee
+
+# Manipulasi & Komputasi Data
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.14.0
+
+# Natural Language Processing & Machine Learning
+scikit-learn>=1.5.0
+nltk>=3.9.0
+gensim>=4.3.0
+wordcloud>=1.9.0
+
+# Visualisasi Data
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Pengambilan Data (Web Scraping)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+tqdm>=4.66.0
+
+# Lingkungan Notebook
+ipykernel>=6.29.0
+nbformat>=5.10.0
+nbconvert>=7.16.0
